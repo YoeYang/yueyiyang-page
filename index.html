@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yueyi Yang</title>
+  <meta name="author" content="Yueyi Yang">
+  <meta name="description" content="Yueyi Yang, doctoral researcher at the Center for Machine Vision and Signal Analysis (CMVS), University of Oulu, working on affective computing and multimodal human behaviour understanding.">
+  <meta property="og:title" content="Yueyi Yang">
+  <meta property="og:description" content="Affective computing and multimodal human behaviour understanding at the University of Oulu.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <script>
+    // Apply the saved (or system) colour theme before first paint to avoid a flash.
+    (() => {
+      let theme = null;
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      document.documentElement.dataset.theme =
+        theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=Lato:wght@400;700;900&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ═══════════════════════════ Top bar ═══════════════════════════ -->
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="#about">Yueyi Yang</a>
+    <nav class="nav" id="site-nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#news">News</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#honors">Honors</a>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <i class="fa-solid fa-moon theme-moon" aria-hidden="true"></i>
+        <i class="fa-solid fa-sun theme-sun" aria-hidden="true"></i>
+      </button>
+      <button class="icon-btn burger" id="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="main">
+
+  <!-- ═══════════════════════════ About ═══════════════════════════ -->
+  <section class="hero" id="about">
+    <div class="hero-photo">
+      <!-- Hovering the photo cross-fades from the portrait to a casual photo -->
+      <div class="photo-swap">
+        <img src="assets/img/profile.jpg" alt="Portrait of Yueyi Yang" width="220" height="290">
+        <img class="photo-alt" src="assets/img/profile-casual.jpg" alt="" width="220" height="290">
+      </div>
+    </div>
+
+    <div class="hero-body">
+      <h1 class="hero-name">Yueyi Yang</h1>
+      <p class="hero-meta">Ph.D. candidate · University of Oulu, Finland · yueyi.yang [at] oulu.fi</p>
+      <p class="hero-tagline">Building multimodal AI that understands human emotion and behaviour.</p>
+
+      <div class="hero-bio">
+        <p>I am a doctoral researcher at the <strong>Center for Machine Vision and Signal Analysis (CMVS)</strong>, <a href="https://www.oulu.fi/en">University of Oulu</a>, in the Hybrid Intelligence program (Profi7), supervised by <a href="https://mikecheninoulu.github.io/">Haoyu Chen</a>. My research uses <strong>multimodal learning</strong> to improve the ability of AI models to understand <strong>human cognitive states</strong>.</p>
+        <p>I believe that, in learning human social behaviour, the availability of supervision is not directly related to the learnability of the cognitive information underlying that behaviour. My approach is therefore to <strong>learn from the actual social outcomes</strong> of interaction participants, rather than merely align with third-party human observers. Through this learning paradigm, I hope to push the boundaries of social intelligence in artificial agents. If you are interested in this direction, please feel free to <a data-email-user="yueyi.yang" data-email-domain="oulu.fi" href="#about">contact me</a>.</p>
+        <p>Before my Ph.D., I earned an M.Sc. from the University of Southern California and a B.Eng. from Beihang University.</p>
+      </div>
+
+      <div class="tags">
+        <span class="tag tag-gold"><i class="fa-solid fa-trophy" aria-hidden="true"></i>1st Place · ACM MM Asia 2025 Grand Challenge</span>
+        <span class="tag">NeurIPS 2026</span>
+        <span class="tag">Hybrid Intelligence · Profi7</span>
+        <span class="tag tag-plain">Data Chair · MiGA @ IJCAI</span>
+        <span class="tag tag-plain">Organiser · HHAI 2025 &amp; 2026</span>
+      </div>
+
+      <div class="btn-row">
+        <!-- mailto: is assembled by site.js from these two attributes, so the address is not plain text here -->
+        <a class="btn btn-primary" data-email-user="yueyi.yang" data-email-domain="oulu.fi" href="#about"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email</a>
+        <a class="btn" href="https://scholar.google.com/citations?user=cPFKffgAAAAJ&amp;hl=en"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i>Scholar</a>
+        <a class="btn" href="https://www.oulu.fi/en/researchers/yueyi-yang"><i class="fa-solid fa-building-columns" aria-hidden="true"></i>University profile</a>
+        <a class="btn" href="https://github.com/YoeYang"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ News ═══════════════════════════ -->
+  <section class="section" id="news">
+    <h2 class="section-title">News</h2>
+    <!-- Newest first. Items dated within 90 days get a "new" badge automatically;
+         class="star" gives a gold highlight. Only the first 6 show until "Show all" is clicked. -->
+    <ol class="news-list" id="news-list">
+      <li>
+        <time datetime="2026-10">Oct 2026</time>
+        <span class="news-text">📌 My interdisciplinary work was accepted as a poster at <b>AAAL 2027</b> (American Association for Applied Linguistics).</span>
+      </li>
+      <li class="star">
+        <time datetime="2026-09">Sep 2026</time>
+        <span class="news-text">🎉 My first paper <a href="#pub-saynext">SayNext-Bench</a> was accepted to <b>NeurIPS 2026</b> E&amp;D track!</span>
+      </li>
+      <li>
+        <time datetime="2026-08">Aug 2026</time>
+        <span class="news-text">📄 <a href="#pub-zeromelo">Zero-MELO</a>, on zero-shot micro-gesture recognition with multimodal LLMs, was accepted to <b>ACM MM 2026</b>.</span>
+      </li>
+      <li>
+        <time datetime="2026-08">Aug 2026</time>
+        <span class="news-text">🗂️ Data Chair for the <b>MiGA</b> workshop on human behaviour analysis for emotion understanding at <b>IJCAI 2026</b>.</span>
+      </li>
+      <li>
+        <time datetime="2026-06">Jun 2026</time>
+        <span class="news-text">🤝 Co-organised the <b>Social &amp; Embodied Intelligence for Multimodal Human-AI Interaction</b> workshop at <b>HHAI 2026</b>.</span>
+      </li>
+      <li>
+        <time datetime="2026-05">May 2026</time>
+        <span class="news-text">📄 New preprint: <a href="#pub-imigue">iMiGUE-3K</a>, the largest micro-gesture dataset to date, with foundation models for gesture-based emotion understanding.</span>
+      </li>
+      <li>
+        <time datetime="2026-02">Feb 2026</time>
+        <span class="news-text">📄 New preprint: <a href="#pub-saynext">SayNext-Bench</a>. Why do LLMs struggle to anticipate what a speaker will say next?</span>
+      </li>
+      <li class="star">
+        <time datetime="2025-12">Dec 2025</time>
+        <span class="news-text">🏆 <b>First place</b> in the ACM Multimedia Asia 2025 Grand Challenge on Multimodal Multiethnic Talking-Head Video Generation.</span>
+      </li>
+      <li>
+        <time datetime="2025-12">Dec 2025</time>
+        <span class="news-text">📄 <a href="#pub-talkinghead">Detection-Aware Inference for Robust Talking-Head Video Generation</a> appeared at <b>ACM MM Asia 2025</b>.</span>
+      </li>
+      <li>
+        <time datetime="2025-08">Aug 2025</time>
+        <span class="news-text">🗂️ Data Chair for the <b>MiGA</b> workshop at <b>IJCAI 2025</b>.</span>
+      </li>
+      <li>
+        <time datetime="2025-06">Jun 2025</time>
+        <span class="news-text">🤝 Co-organised the <b>Multimodal Interaction Analytics for Hybrid Intelligence</b> interactive event at <b>HHAI 2025</b>.</span>
+      </li>
+      <li>
+        <time datetime="2024-09">Sep 2024</time>
+        <span class="news-text">🎓 Started my Ph.D. at <b>CMVS, University of Oulu</b>.</span>
+      </li>
+    </ol>
+    <button class="more-btn" id="news-more" type="button" aria-expanded="false" hidden></button>
+  </section>
+
+  <!-- ═══════════════════════════ Research ═══════════════════════════ -->
+  <section class="section" id="research">
+    <h2 class="section-title">Research</h2>
+    <p class="statement">People show how they feel through many channels at once: <span class="hl">face, body, voice and words</span>. I ask whether multimodal AI models actually perceive these signals, build <span class="hl">benchmarks</span> that expose where they fail, and use what we learn to move toward <span class="hl">hybrid intelligence</span>, AI systems that work together with people.</p>
+
+    <div class="pillars">
+      <article class="pillar">
+        <h3>Benchmarks &amp; Datasets</h3>
+        <p>New tasks that ask whether machines can perceive a person’s internal state, such as emotion and intention, from multimodal information as humans do.</p>
+        <ul>
+          <li><a href="#pub-saynext">SayNext-Bench</a> <small>NeurIPS 2026</small></li>
+          <li><a href="#pub-imigue">iMiGUE-3K</a> <small>arXiv 2026</small></li>
+        </ul>
+      </article>
+      <article class="pillar">
+        <h3>Diagnosis &amp; Insights</h3>
+        <p>How current multimodal LLMs perceive human emotion, and the mechanisms behind it.</p>
+        <ul>
+          <li><a href="#pub-mirage">Affective Mirage</a> <small>under review</small></li>
+        </ul>
+      </article>
+      <article class="pillar">
+        <h3>Models &amp; Applications</h3>
+        <p>Multimodal LLMs that better perceive micro-expressions, micro-gestures and the complex emotions underlying conversation.</p>
+        <ul>
+          <li><a href="#pub-zeromelo">Zero-MELO</a> <small>ACM MM 2026</small></li>
+          <li><a href="#pub-talkinghead">Talking-head generation</a> <small>ACM MM Asia 2025</small></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ Publications ═══════════════════════════ -->
+  <section class="section" id="publications">
+    <h2 class="section-title">Publications</h2>
+    <!-- Each data-filter must match a word in a paper's data-tags.
+         site.js fills in the counts and hides filters that match nothing. -->
+    <div class="filters" id="pub-filters" role="group" aria-label="Filter publications" hidden>
+      <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+      <button class="filter" type="button" data-filter="conference" aria-pressed="false">Conference</button>
+      <button class="filter" type="button" data-filter="preprint" aria-pressed="false">Preprint</button>
+      <button class="filter" type="button" data-filter="under-review" aria-pressed="false">Under review</button>
+    </div>
+
+    <article class="pub featured" id="pub-saynext" data-tags="conference">
+      <a class="pub-thumb" href="https://arxiv.org/abs/2602.00327" aria-hidden="true" tabindex="-1">
+        <img src="assets/img/saynext.jpg" alt="" width="960" height="489" loading="lazy">
+      </a>
+      <div class="pub-body">
+        <h3 class="pub-title"><a href="https://arxiv.org/abs/2602.00327">SayNext-Bench: Why Do LLMs Struggle with Next-Utterance Anticipation?</a></h3>
+        <p class="pub-authors"><span class="me">Yueyi Yang</span>, H. Liu, F. Kang, M. Zhang, Z. Lian, H. Tang, H. Chen</p>
+        <p class="pub-venue"><span><b>NeurIPS 2026</b> · E&amp;D Track</span></p>
+        <p class="pub-summary">A benchmark showing that even leading multimodal LLMs struggle to anticipate what a speaker will say next, with a dual-route model, SayNext-Chat, that narrows the gap.</p>
+        <p class="pub-links">
+          <a href="https://arxiv.org/abs/2602.00327">arXiv</a>
+          <a href="https://arxiv.org/pdf/2602.00327">PDF</a>
+          <button class="link-btn bib-btn" type="button" aria-expanded="false">BibTeX</button>
+        </p>
+        <div class="bib" hidden>
+          <button class="copy-btn" type="button">Copy</button>
+<pre>@inproceedings{yang2026saynext,
+  title     = {SayNext-Bench: Why Do LLMs Struggle with Next-Utterance Anticipation?},
+  author    = {Yang, Yueyi and Liu, Haotian and Kang, Fang and Zhang, Mengqi and Lian, Zheng and Tang, Hao and Chen, Haoyu},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2026}
+}</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="pub" id="pub-mirage" data-tags="under-review">
+      <div class="pub-thumb">
+        <img src="assets/img/mirage.jpg" alt="" width="960" height="484" loading="lazy">
+      </div>
+      <div class="pub-body">
+        <h3 class="pub-title">Affective Mirage? Diagnosing Visual Grounding in Emotion Recognition with Vision Language Models</h3>
+        <p class="pub-authors"><span class="me">Yueyi Yang</span>, C. Wang, H. Chen</p>
+        <p class="pub-venue"><span><b>Under review</b>, 2026</span></p>
+      </div>
+    </article>
+
+    <article class="pub" id="pub-zeromelo" data-tags="conference">
+      <a class="pub-thumb" href="https://arxiv.org/abs/2608.14854" aria-hidden="true" tabindex="-1">
+        <img src="assets/img/zeromelo.jpg" alt="" width="916" height="977" loading="lazy">
+      </a>
+      <div class="pub-body">
+        <h3 class="pub-title"><a href="https://arxiv.org/abs/2608.14854">Zero-MELO: Test-Time Evidence Calibration with Multimodal LLMs for Zero-Shot Micro-Gesture Recognition</a></h3>
+        <p class="pub-authors">C. Wang, H. Xie, <span class="me">Yueyi Yang</span>, H. Chen</p>
+        <p class="pub-venue"><span><b>ACM MM 2026</b> · ACM International Conference on Multimedia</span></p>
+        <p class="pub-summary">Test-time evidence calibration that lifts zero-shot micro-gesture recognition with multimodal LLMs from 16.15% to 26.84% mean-class accuracy on iMiGUE.</p>
+        <p class="pub-links">
+          <a href="https://arxiv.org/abs/2608.14854">arXiv</a>
+          <a href="https://arxiv.org/pdf/2608.14854">PDF</a>
+          <a href="https://zero-melo.github.io/Zero-MELO/">Project</a>
+          <button class="link-btn bib-btn" type="button" aria-expanded="false">BibTeX</button>
+        </p>
+        <div class="bib" hidden>
+          <button class="copy-btn" type="button">Copy</button>
+<pre>@inproceedings{wang2026zeromelo,
+  title     = {Zero-MELO: Test-Time Evidence Calibration with Multimodal LLMs for Zero-Shot Micro-Gesture Recognition},
+  author    = {Wang, Chengyan and Xie, Hanliang and Yang, Yueyi and Chen, Haoyu},
+  booktitle = {Proceedings of the ACM International Conference on Multimedia (MM)},
+  year      = {2026}
+}</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="pub" id="pub-imigue" data-tags="preprint">
+      <a class="pub-thumb" href="https://arxiv.org/abs/2605.17179" aria-hidden="true" tabindex="-1">
+        <img src="assets/img/imigue3k.jpg" alt="" width="960" height="652" loading="lazy">
+      </a>
+      <div class="pub-body">
+        <h3 class="pub-title"><a href="https://arxiv.org/abs/2605.17179">iMiGUE-3K: A Large-Scale Benchmark for Micro-Gesture Analysis with Self-Supervised Learning</a></h3>
+        <p class="pub-authors">C. Wang, H. Chen, H. Wei, <span class="me">Yueyi Yang</span>, Y. Chen, G. Zhao</p>
+        <p class="pub-venue"><span><b>arXiv</b> preprint, 2026</span></p>
+        <p class="pub-summary">The largest micro-gesture dataset to date, with over 3.4K in-the-wild interview videos, plus foundation models for gesture-based emotion understanding.</p>
+        <p class="pub-links">
+          <a href="https://arxiv.org/abs/2605.17179">arXiv</a>
+          <a href="https://arxiv.org/pdf/2605.17179">PDF</a>
+          <button class="link-btn bib-btn" type="button" aria-expanded="false">BibTeX</button>
+        </p>
+        <div class="bib" hidden>
+          <button class="copy-btn" type="button">Copy</button>
+<pre>@article{wang2026imigue3k,
+  title   = {iMiGUE-3K: A Large-Scale Benchmark for Micro-Gesture Analysis with Self-Supervised Learning},
+  author  = {Wang, Chengyan and Chen, Haoyu and Wei, Hui and Yang, Yueyi and Chen, Yunquan and Zhao, Guoying},
+  journal = {arXiv preprint arXiv:2605.17179},
+  year    = {2026}
+}</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="pub" id="pub-talkinghead" data-tags="conference">
+      <div class="pub-thumb" style="--thumb-bg:#0c1117">
+        <img src="assets/img/talkinghead.jpg" alt="" width="802" height="766" loading="lazy">
+      </div>
+      <div class="pub-body">
+        <h3 class="pub-title">Detection-Aware Inference for Robust Talking-Head Video Generation</h3>
+        <p class="pub-authors">S. Azimidokht, F. Kang, <span class="me">Yueyi Yang</span>, H. Chen</p>
+        <p class="pub-venue"><span><b>ACM MM Asia 2025</b> · 7th ACM International Conference on Multimedia in Asia</span><span class="tag tag-gold"><i class="fa-solid fa-trophy" aria-hidden="true"></i>1st Place · ACM MM Asia 2025 Grand Challenge</span></p>
+        <p class="pub-links">
+          <button class="link-btn bib-btn" type="button" aria-expanded="false">BibTeX</button>
+        </p>
+        <div class="bib" hidden>
+          <button class="copy-btn" type="button">Copy</button>
+<pre>@inproceedings{azimidokht2025detection,
+  title     = {Detection-Aware Inference for Robust Talking-Head Video Generation},
+  author    = {Azimidokht, S. and Kang, F. and Yang, Yueyi and Chen, H.},
+  booktitle = {Proceedings of the 7th ACM International Conference on Multimedia in Asia (MMAsia)},
+  year      = {2025}
+}</pre>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- ═══════════════════════════ Experience & education ═══════════════════════════ -->
+  <section class="section" id="experience">
+    <h2 class="section-title">Experience &amp; Education</h2>
+    <ol class="timeline">
+      <li class="now">
+        <span class="tl-date">Sep 2024 – present</span>
+        <p class="tl-title"><b>Doctoral Researcher (Ph.D. candidate)</b> · University of Oulu, Finland</p>
+        <p class="tl-desc">Center for Machine Vision and Signal Analysis (CMVS) · Hybrid Intelligence program (Profi7)</p>
+      </li>
+      <li>
+        <span class="tl-date">Feb 2021 – Aug 2024</span>
+        <p class="tl-title"><b>Software Engineer</b> · Institute of Computing Technology, Chinese Academy of Sciences, Beijing</p>
+      </li>
+      <li>
+        <span class="tl-date">Aug 2019 – Dec 2020</span>
+        <p class="tl-title"><b>M.Sc. in Electrical Engineering and Machine Learning</b> · University of Southern California, Los Angeles</p>
+        <p class="tl-desc">Viterbi School of Engineering · GPA 3.92/4.0</p>
+      </li>
+      <li>
+        <span class="tl-date">Aug 2015 – Jun 2019</span>
+        <p class="tl-title"><b>B.Eng. in Instrumentation &amp; Optoelectronic Engineering and Computer Vision</b> · Beihang University, Beijing</p>
+        <p class="tl-desc">Shen Yuan Honors College · GPA 3.7/4.0</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ═══════════════════════════ Honors & service ═══════════════════════════ -->
+  <section class="section" id="honors">
+    <div class="two-col">
+      <div>
+        <h2 class="section-title">Honors</h2>
+        <ul class="icon-list">
+          <li><i class="fa-solid fa-trophy gold" aria-hidden="true"></i><b>First Place</b>, Grand Challenge on Multimodal Multiethnic Talking-Head Video Generation, ACM Multimedia Asia <span class="when">2025</span></li>
+          <li><i class="fa-solid fa-award" aria-hidden="true"></i><b>Outstanding Academic Achievement Award</b>, Beihang University <span class="when">2018</span></li>
+          <li><i class="fa-solid fa-award" aria-hidden="true"></i><b>Outstanding Student Leader</b> (three times), Beihang University <span class="when">2015–2018</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="section-title">Service</h2>
+        <ul class="icon-list">
+          <li><i class="fa-solid fa-database" aria-hidden="true"></i><b>Data Chair</b>, Joint Workshop on Human Behavior Analysis for Emotion Understanding (MiGA), IJCAI <span class="when">2025 &amp; 2026</span></li>
+          <li><i class="fa-solid fa-people-group" aria-hidden="true"></i><b>Organiser</b>, Social &amp; Embodied Intelligence for Multimodal Human-AI Interaction Workshop, HHAI <span class="when">2026</span></li>
+          <li><i class="fa-solid fa-people-group" aria-hidden="true"></i><b>Organiser</b>, Multimodal Interaction Analytics for Hybrid Intelligence Interactive Event, HHAI <span class="when">2025</span></li>
+        </ul>
+        <p class="sub-title">Outreach</p>
+        <ul class="icon-list">
+          <li><i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i><b>Vice President</b>, University Volunteer Association, Beihang University <span class="when">2016–2018</span></li>
+          <li><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>Volunteer teaching for under-resourced children <span class="when">2017–2019</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Yueyi Yang · Last updated November 2026</p>
+    <!-- Design inspired by Kathy Garcia's website: https://garciakathy.github.io/ -->
+  </div>
+</footer>
+</body>
+</html>

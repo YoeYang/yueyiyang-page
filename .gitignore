@@ -1,0 +1,9 @@
+# Full-size source figures are kept locally and not published
+assets/img/originals/
+
+# OS and editor files
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
