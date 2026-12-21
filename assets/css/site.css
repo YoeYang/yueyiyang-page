@@ -357,6 +357,7 @@ p { margin: 0 0 12px; }
   background-image: url("https://mapmyvisitors.com/generated_content/backs/bg-w_300-co_0f2944-cl_3a6496.png") !important;
 }
 [data-theme="dark"] .visitor-map .jvectormap-marker { fill: #a9cdf8; stroke: #0f2944; }
+[data-theme="dark"] .visitor-map .mapmyvisitors-visitors { color: #e5e8ee !important; }   /* pageview counter */
 [data-theme="dark"] .visitor-map .jvectormap-marker[fill-opacity="1"] { fill: #e2a94b; }
 
 /* ── Responsive ─────────────────────────────────────────────────────────── */
