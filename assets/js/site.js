@@ -40,7 +40,7 @@
 
   /* ── News: automatic "new" badges and the show-all toggle ──────────────── */
   const NEWS_VISIBLE = 6;
-  const NEW_FOR_DAYS = 90;
+  const NEW_FOR_DAYS = 31;   // only news from the last month gets a "new" badge
   const newsList = document.getElementById('news-list');
   const newsItems = [...newsList.children];
   newsItems.forEach((li, i) => {
