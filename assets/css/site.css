@@ -345,6 +345,20 @@ p { margin: 0 0 12px; }
 .site-footer { margin-top: 48px; padding: 22px 0 40px; border-top: 1px solid var(--line); color: var(--ink-3); font-size: 13.5px; }
 .site-footer p { margin: 0; }
 
+/* Visitor map (mapmyvisitors.com widget). Light mode uses the colours in the script URL;
+   dark mode swaps the ocean colour and the pre-rendered land image (its URL encodes w/co/cl).
+   Marker colours are overridden here because the widget hard-codes its own. */
+.visitor-map { width: 300px; max-width: 100%; margin: 0 0 14px; }
+.visitor-map #mapmyvisitors-widget { margin: 0 !important; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); }
+.visitor-map .jvectormap-marker { fill: #3570c0; stroke: #fff; }
+.visitor-map .jvectormap-marker[fill-opacity="1"] { fill: #d98a1c; }   /* live / recent visitors */
+[data-theme="dark"] .visitor-map .mapmyvisitors-map-container { background-color: #0f2944 !important; }
+[data-theme="dark"] .visitor-map .mapmyvisitors-map {
+  background-image: url("https://mapmyvisitors.com/generated_content/backs/bg-w_300-co_0f2944-cl_3a6496.png") !important;
+}
+[data-theme="dark"] .visitor-map .jvectormap-marker { fill: #a9cdf8; stroke: #0f2944; }
+[data-theme="dark"] .visitor-map .jvectormap-marker[fill-opacity="1"] { fill: #e2a94b; }
+
 /* ── Responsive ─────────────────────────────────────────────────────────── */
 @media (max-width: 880px) {
   .burger { display: inline-grid; }
