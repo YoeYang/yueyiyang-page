@@ -11,7 +11,6 @@
   --accent-strong: #3570c0;  /* filled backgrounds behind white text */
   --accent-soft: #edf4fd;    /* tinted surfaces */
   --accent-line: #cde0f7;
-  --signature: #0f2944;      /* Y³ signature mark, same navy as the favicon */
 
   --bg: #ffffff;
   --surface: #f6f8fb;
@@ -42,7 +41,6 @@
   --accent-strong: #3570c0;
   --accent-soft: #15253a;
   --accent-line: #25466e;
-  --signature: #84b9f6;
 
   --bg: #11141a;
   --surface: #181c24;
@@ -109,14 +107,13 @@ p { margin: 0 0 12px; }
 .brand { font-size: 18px; font-weight: 900; letter-spacing: -0.01em; color: var(--ink); white-space: nowrap; }
 .brand:hover { color: var(--accent); text-decoration: none; }
 .brand { display: inline-flex; align-items: center; gap: 8px; }
+/* Pixel-art avatar before the name (same image as the favicon). */
 .brand::before {
-  content: ""; width: 30px; height: 30px; flex: none;
-  background: var(--signature);
-  -webkit-mask: url("../img/signature.svg") center / contain no-repeat;
-          mask: url("../img/signature.svg") center / contain no-repeat;
-  transition: background-color 0.15s;
+  content: ""; width: 32px; height: 32px; flex: none;
+  background: url("../img/avatar.png") center / contain no-repeat;
+  transition: transform 0.2s;
 }
-.brand:hover::before { background: var(--accent); }
+.brand:hover::before { transform: rotate(-8deg) scale(1.08); }
 
 .nav { display: flex; gap: 2px; margin-left: auto; }
 .nav a {
